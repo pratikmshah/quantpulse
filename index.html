@@ -87,6 +87,8 @@
           <a href="#etfs-section">1. Macro ETFs ↓</a>
           <span>|</span>
           <a href="#stocks-section">2. Stocks &amp; Leaders ↓</a>
+          <span>|</span>
+          <a href="#rrg-section">3. Relative Rotation Graph ↓</a>
         </div>
       </div>
 
@@ -215,6 +217,29 @@
       </section>
 
     </div>
+
+    <!-- SECTION 3: RELATIVE ROTATION GRAPH IFRAME -->
+    <section id="rrg-section" class="sheet-card">
+      <div class="sheet-card-header">
+        <div class="sheet-title-wrap">
+          <span class="pulse-dot-amber"></span>
+          <h2 class="sheet-title">3. Relative Rotation Graph</h2>
+          <span class="pill-amber font-mono">Live Sheet</span>
+        </div>
+        <div>
+          <button type="button" onclick="TerminalUI.reloadSingleFrame('rrg')" class="btn-secondary">
+            Reload RRG
+          </button>
+        </div>
+      </div>
+
+      <div id="rrg-frame-wrap" class="sheet-frame-wrap">
+        <iframe id="rrg-iframe"
+                title="Relative Rotation Graph Google Sheet"
+                src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTj_uoqcPuMWRew026XYqOXbCgBlAGIEOta9a157WJ0odwlPRnmdOHCMM61ufbuO1IwNWgDZ0U5KgKh/pubhtml?widget=true&amp;headers=false"
+                loading="lazy"></iframe>
+      </div>
+    </section>
 
   </main>
 
