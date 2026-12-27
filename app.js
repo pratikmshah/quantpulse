@@ -1,7 +1,8 @@
 // Embedded Google Sheets Iframe Sources
 const IFRAME_SOURCES = {
   etfs: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQUMru7EYeezAxCzyDbqbj5kwpcCI9nIVVqQb_UJY1nzkas55_rNOnps14ymD27awudy6qCFWEusI8h/pubhtml?widget=true&headers=false',
-  stocks: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTEu63iygiqETe_-jsNgE2KbG6krw6JT7gjP615q0u5wZDceE6A8YOkANajGjuHwYpPIuadMIAdOHNQ/pubhtml?widget=true&headers=false'
+  stocks: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTEu63iygiqETe_-jsNgE2KbG6krw6JT7gjP615q0u5wZDceE6A8YOkANajGjuHwYpPIuadMIAdOHNQ/pubhtml?widget=true&headers=false',
+  rrg: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTj_uoqcPuMWRew026XYqOXbCgBlAGIEOta9a157WJ0odwlPRnmdOHCMM61ufbuO1IwNWgDZ0U5KgKh/pubhtml?widget=true&headers=false'
 };
 
 // S&P 500 GICS Sub-Sector ETFs
@@ -164,7 +165,7 @@ const TerminalUI = {
     this.scale = scale;
     const pct = `${(100 / scale).toFixed(2)}%`;
 
-    ['etfs-iframe', 'stocks-iframe'].forEach(id => {
+    ['etfs-iframe', 'stocks-iframe', 'rrg-iframe'].forEach(id => {
       const frame = document.getElementById(id);
       if (!frame) return;
       frame.style.width = pct;
@@ -193,6 +194,7 @@ const TerminalUI = {
     }
     this.reloadSingleFrame('etfs');
     this.reloadSingleFrame('stocks');
+    this.reloadSingleFrame('rrg');
     this.renderChartGallery(true);
   },
 
